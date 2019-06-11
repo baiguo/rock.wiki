@@ -1,1 +1,2 @@
-Welcome to the rock wiki!
+# rock实现目标
+rock框架是采用go语言设计的框架，可以支持分布式部署、高并发、服务器热更新特点
